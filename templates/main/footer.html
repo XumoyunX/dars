@@ -1,0 +1,125 @@
+{% load static %}
+{% load i18n %}
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Elbim Energy vs Elbim elektronin</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="description" content="Elbim Energy vs Elbim elektronin">
+  <meta name="keywords" content="construction, html, template, responsive, corporate">
+  <meta name="author" content="">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <!-- Fav Icon -->
+  <link rel="shortcut icon" href="{% static 'images/rasm_2.jpg' %}">
+  <!-- Style CSS -->
+  <link href="{% static 'css/bootstrap.css' %}" rel="stylesheet">
+  <link href="{% static 'css/style.css' %}" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'dist/color-default.css' %}">
+  <link rel="stylesheet" href="{% static 'dist/color-switcher.css' %}">
+  <link href="{% static 'css/magnific-popup.css' %}" rel="stylesheet">
+  <link href="{% static 'css/animate.css' %}" rel="stylesheet">
+  <link href="{% static 'css/owl.css' %}" rel="stylesheet">
+  <link href="{% static 'css/jquery.fancybox.css' %}" rel="stylesheet">
+  <link href="{% static 'css/style_slider.css' %}" rel="stylesheet">
+  <link href="{% static 'rs-plugin/css/settings.css' %}" rel="stylesheet">
+
+  <style>
+    .dropdown_lang form {
+      background-color: white;
+      transition: all .5s;
+    }
+    .dropdown_lang form button {
+      background-color: transparent;
+      padding: 3px 15px;
+    }
+
+    .dropdown_lang form:hover {
+      background-color: #fdc716;
+    }
+
+    .slidertext1 {
+      top: 0!important;
+    }
+
+    .slidertext2 {
+      top: 100px!important;
+    }
+  </style>
+</head>
+
+<body>
+
+
+    <footer class="footer-sec">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 col-sm-12">
+            <div class="footer-info">
+              <div class="footer-logo"> <a href="{% url 'index' %}"><img class="footer-logo-default" src="{% static 'images/Frame 5.png' %}"
+                    alt=""> </a> </div>
+              <p>{% trans "Bizning vazifamiz - yuqori sifatli mahsulot va xizmatlarni arzon narxlarda taklif qilish orqali mijozlarning ishonchini eng yuqori darajada saqlashdir." %}</p>
+              <ul class="footer-social">
+                <li><a href="#"><i class="fa fa-facebook-square" aria-hidden="true"></i></a></li>
+                <li><a href="#"><i class="fa fa-twitter-square" aria-hidden="true"></i></a></li>
+                <li><a href="#"><i class="fa fa-google-plus-square" aria-hidden="true"></i></a></li>
+                <li><a href="#"><i class="fa fa-linkedin-square" aria-hidden="true"></i></a></li>
+                <li><a href="#"><i class="fa fa-vimeo-square" aria-hidden="true"></i></a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-8">
+            <div class="row">
+              <div class="col-md-6 col-sm-6" style="display: flex; justify-content: center;">
+                <div class="footer-info">
+                  <h3 class="footer-title">{% trans "Bo'limlar" %}</h3>
+                  <ul class="service-link">
+                    <li> <a href="{% url 'index' %}">{% trans "Asosiy" %}</a> </li>
+                    <li> <a href="{% url 'about' %}">{% trans "Biz haqimizda" %}</a> </li>
+                    <li> <a href="{% url 'automation' %}">{% trans "Yechimlar" %}</a> </li>
+                    <li> <a href="{% url 'service' %}">{% trans "Services" %}</a> </li>
+                    <li> <a href="{% url 'partners' %}">{% trans "Hamkorlar" %}</a> </li>
+                    <li> <a href="{% url 'shop' %}">{% trans "Marketing" %}</a> </li>
+                    <li> <a href="{% url 'contact' %}">{% trans "Contact" %}</a> </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6 col-sm-6">
+                <div class="footer-info">
+                  <h3 class="footer-title">{% trans "Contact" %}</h3>
+                  <ul class="footer-adress">
+                    <li><i class="fa fa-map-marker"></i><span>{% trans "100005, Fergana yoli str. 222/4 Tashkent/<b>O'zbekiston" %}</b></span></li>
+                    <li><i class="fa fa-phone"></i><span>{% trans "Tel: +99878 120 31 72" %}<br> +998 93 555 13 54</span></li>
+                    <li><i class="fa fa-envelope-o"></i><span>{% trans "Email: info@elbimelektronik.uz" %}</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+    </footer>
+
+
+
+
+
+  <script src="{% static 'js/jquery-2.1.4.min.js' %}"></script>
+  <script src="{% static 'js/bootstrap.min.js' %}"></script>
+  <script src="{% static 'js/jquery.magnific-popup.min.js' %}"></script>
+  <script src="{% static 'js/imagesloaded.pkgd.min.js' %}"></script>
+  <script src="{% static 'js/isotope.pkgd.min.js' %}"></script>
+  <script src="{% static 'js/jquery.fancybox8cbb.js?v=2.1.5' %}"></script>
+  <script src="{% static 'js/owl.carousel.js' %}"></script>
+  <script src="{% static 'rs-plugin/js/jquery.themepunch.tools.min.js' %}"></script>
+  <script src="{% static 'rs-plugin/js/jquery.themepunch.revolution.min.js' %}"></script>
+  <script src="{% static 'js/counter.js' %}"></script>
+  <script src="{% static 'js/script.js' %}"></script>
+  <!--jquery end-->
+</body>
+
+</html>
